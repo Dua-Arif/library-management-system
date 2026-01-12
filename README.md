@@ -101,9 +101,8 @@ LibrarySystem.java
 
 ## 👨‍💻 Author
 
-**Your Name**  
-📧 Email: your-email@example.com  
-🌐 GitHub: https://github.com/your-username
+**Dua Arif**  
+🌐 GitHub: https://github.com/Dua-Arif
 
 ---
 
